@@ -1,0 +1,70 @@
+{
+  "repository_id": "1504744865",
+  "name": "Shuffle",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de Shuffle",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Incidentes y playbooks",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Flujos y conectores",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Alertas sintéticas y gestión de secretos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Integración con SIEM y tickets",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Reintentos, trazabilidad y revisión humana",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Automatización de respuesta en laboratorio",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con Shuffle: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

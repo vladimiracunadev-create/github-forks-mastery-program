@@ -1,0 +1,70 @@
+{
+  "repository_id": "1412507019",
+  "name": "agentic-qe",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de agentic-qe",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Diseño de pruebas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Cobertura",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Generación de casos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Pruebas inestables",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Revisión y triage",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Integración CI",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con agentic-qe: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

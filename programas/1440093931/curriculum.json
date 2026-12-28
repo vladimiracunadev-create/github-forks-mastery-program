@@ -1,0 +1,70 @@
+{
+  "repository_id": "1440093931",
+  "name": "treg",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de treg",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Herramientas y APIs",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Catálogos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Autenticación",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Costos y cuotas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Registro de herramientas internas",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Gobernanza de llamadas",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con treg: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

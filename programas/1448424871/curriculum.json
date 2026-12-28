@@ -1,0 +1,80 @@
+{
+  "repository_id": "1448424871",
+  "name": "agent-framework",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de agent-framework",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Agentes y mensajes",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Configuración",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Herramientas",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Workflows",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Estado e interfaces",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Integración con servicios",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Aprobaciones",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Evaluación y despliegue",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con agent-framework: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

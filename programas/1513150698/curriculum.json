@@ -1,0 +1,75 @@
+{
+  "repository_id": "1513150698",
+  "name": "prowler",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de prowler",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Inventario cloud",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Controles y marcos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Cuenta de prueba y permisos de lectura",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Hallazgos y evidencia",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Remediación priorizada",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Informes de cumplimiento",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Automatización de controles",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con prowler: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

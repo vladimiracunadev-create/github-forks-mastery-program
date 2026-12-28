@@ -1,0 +1,70 @@
+{
+  "repository_id": "1383977224",
+  "name": "security-audit-skill",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de security-audit-skill",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Alcance",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Inventario de código",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Cobertura",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Revisión de hallazgos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Verificación independiente",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Remediación y reporte",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con security-audit-skill: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

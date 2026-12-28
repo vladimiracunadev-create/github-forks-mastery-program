@@ -1,0 +1,100 @@
+{
+  "repository_id": "1512907457",
+  "name": "godot",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de godot",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Editor y escenas",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Nodos",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C004",
+          "title": "GDScript",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Señales",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Física e input",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C003",
+          "title": "UI",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Animación",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Diseño 2D",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C003",
+          "title": "Escenas 3D",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Optimización",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Exportación",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Extensiones y proyecto original",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C004",
+          "title": "Proyecto original aplicado con godot: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

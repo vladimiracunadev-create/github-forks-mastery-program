@@ -1,0 +1,80 @@
+{
+  "repository_id": "1512908240",
+  "name": "GDevelop",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de GDevelop",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Objetos y escenas",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Eventos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Comportamientos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Variables",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Animación y sonidos propios",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Diseño de niveles originales",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Multijugador conceptual",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Optimización y exportación",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con GDevelop: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

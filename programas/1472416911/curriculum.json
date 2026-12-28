@@ -1,0 +1,70 @@
+{
+  "repository_id": "1472416911",
+  "name": "open-code-review",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de open-code-review",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "CLI",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Configuración de modelos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Reglas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Hallazgos y evidencia",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Integración CI",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Métricas de revisión",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con open-code-review: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

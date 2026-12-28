@@ -1,0 +1,75 @@
+{
+  "repository_id": "1458926068",
+  "name": "SPHEREX",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de SPHEREX",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Coordenadas celestes",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Datos de imágenes",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Series temporales",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Visualización",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Calibración y ruido",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Interpretación y límites",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Proyecto astronómico",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con SPHEREX: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

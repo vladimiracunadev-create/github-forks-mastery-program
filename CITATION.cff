@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "GitHub Forks Mastery Program"
+message: "Si usas este material, cítalo así."
+type: dataset
+authors:
+  - family-names: "Acuña"
+    given-names: "Vladimir"
+version: "0.1.0"
+date-released: "2026-12-28"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/vladimiracunadev-create/github-forks-mastery-program"

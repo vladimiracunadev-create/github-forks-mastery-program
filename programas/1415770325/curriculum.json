@@ -1,0 +1,75 @@
+{
+  "repository_id": "1415770325",
+  "name": "manim",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de manim",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Escenas y objetos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Transformaciones",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Texto y LaTeX",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Gráficas",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Animación de demostraciones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Cámaras y render",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Producción pedagógica",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con manim: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "repository_id": "1364502931",
+  "name": "erpnext",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de erpnext",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Empresa y procesos",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Clientes y proveedores",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Inventario",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Compras y ventas",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C003",
+          "title": "Contabilidad simulada",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Manufactura",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Personal y permisos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Reportes",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Integraciones y personalización",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Caso empresarial",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C004",
+          "title": "Proyecto original aplicado con erpnext: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

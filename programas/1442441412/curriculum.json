@@ -1,0 +1,70 @@
+{
+  "repository_id": "1442441412",
+  "name": "heretic",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de heretic",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Representaciones internas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Cuantización y requisitos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Métricas conductuales inocuas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Sesgos y alucinaciones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Integridad y validación de seguridad",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Evaluación comparativa responsable",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con heretic: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

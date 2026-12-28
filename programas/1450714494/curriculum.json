@@ -1,0 +1,75 @@
+{
+  "repository_id": "1450714494",
+  "name": "hermes-agent",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de hermes-agent",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Agente y herramientas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Configuración de modelos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Sesiones y memoria",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Skills y aprendizaje",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Integraciones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Aprobaciones y privacidad",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Evaluación longitudinal",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con hermes-agent: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

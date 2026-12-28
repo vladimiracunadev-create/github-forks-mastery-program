@@ -1,0 +1,80 @@
+{
+  "repository_id": "1515608347",
+  "name": "mathlib4",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de mathlib4",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Tipos y lógica",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Lean y Lake",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Expresiones y teoremas",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Tácticas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Álgebra y análisis",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Búsqueda de lemas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Pruebas verificadas",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Contribuciones",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con mathlib4: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

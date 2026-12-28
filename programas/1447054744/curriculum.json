@@ -1,0 +1,70 @@
+{
+  "repository_id": "1447054744",
+  "name": "craft-anything",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de craft-anything",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Requisitos funcionales",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Análisis autorizado",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Diseño independiente",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Prototipos originales",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Pruebas de comportamiento",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Documentación y licencias",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con craft-anything: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

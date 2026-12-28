@@ -1,0 +1,70 @@
+{
+  "repository_id": "1457825978",
+  "name": "SpacePixels",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de SpacePixels",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Imágenes alineadas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Detección de movimiento",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Brillo y curvas de luz",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Ruido y falsos positivos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Informes",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Validación científica",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con SpacePixels: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

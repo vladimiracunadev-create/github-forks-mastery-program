@@ -1,0 +1,80 @@
+{
+  "repository_id": "1490309711",
+  "name": "obs-studio",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de obs-studio",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Fuentes y escenas",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Audio",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Resolución y codificación",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Grabación",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Transmisión",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Filtros",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Control de rendimiento",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Integraciones",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con obs-studio: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

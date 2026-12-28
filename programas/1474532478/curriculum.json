@@ -1,0 +1,75 @@
+{
+  "repository_id": "1474532478",
+  "name": "dbeaver",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de dbeaver",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Conexiones y drivers",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "SQL y exploración",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Modelado ER",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Importación y exportación",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Transacciones y planes",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Comparación SQL Server y PostgreSQL",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Administración segura",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con dbeaver: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

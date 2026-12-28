@@ -1,0 +1,80 @@
+{
+  "repository_id": "1437199057",
+  "name": "opencode",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de opencode",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "CLI y modelos",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Contexto de repositorio",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Herramientas y permisos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Configuración y proveedores",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Agentes y extensiones",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Pruebas y revisión",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Evaluación comparativa",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Integración con modelos locales",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con opencode: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

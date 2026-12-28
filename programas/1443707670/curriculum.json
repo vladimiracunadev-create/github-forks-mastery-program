@@ -1,0 +1,70 @@
+{
+  "repository_id": "1443707670",
+  "name": "headcount",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de headcount",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Organigrama y roles",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Plugins departamentales",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Delegación y controles",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Flujos entre áreas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Indicadores",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Diseño de organización original",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con headcount: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

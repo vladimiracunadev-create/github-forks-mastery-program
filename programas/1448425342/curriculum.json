@@ -1,0 +1,75 @@
+{
+  "repository_id": "1448425342",
+  "name": "browser-use",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de browser-use",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "DOM y navegación",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Sesiones de prueba",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Interacciones y resultados",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Extracción de datos propios",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Manejo de errores",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Permisos y privacidad",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Evaluación de tareas",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con browser-use: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

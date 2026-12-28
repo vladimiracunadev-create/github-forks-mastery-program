@@ -1,0 +1,70 @@
+{
+  "repository_id": "1512906688",
+  "name": "mergekit",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de mergekit",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Pesos y arquitecturas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Compatibilidad de modelos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Configuración de fusión",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Métodos de combinación",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Evaluación y licencias",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Validación de un modelo derivado",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con mergekit: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

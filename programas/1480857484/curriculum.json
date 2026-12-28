@@ -1,0 +1,75 @@
+{
+  "repository_id": "1480857484",
+  "name": "codex-security",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de codex-security",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Modelado de riesgos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Escaneo de repositorios propios",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "CLI y SDK",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Validación de hallazgos",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Corrección segura",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Pruebas de regresión",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Reportes",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con codex-security: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

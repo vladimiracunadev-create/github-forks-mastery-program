@@ -1,0 +1,70 @@
+{
+  "repository_id": "1468918598",
+  "name": "ARTEX",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de ARTEX",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Alcance y reglas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Arquitectura multiagente",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Entorno aislado",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Evidencia defensiva",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Validación de resultados",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Remediación y trazabilidad",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con ARTEX: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

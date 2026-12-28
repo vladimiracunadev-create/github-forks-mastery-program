@@ -1,0 +1,70 @@
+{
+  "repository_id": "1469190786",
+  "name": "ScopeSentry",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de ScopeSentry",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Superficie de activos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Alcance y autorización",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Entorno local",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Inventario",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Clasificación de hallazgos",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Remediación y reportes",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con ScopeSentry: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

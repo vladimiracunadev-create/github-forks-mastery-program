@@ -1,0 +1,75 @@
+{
+  "repository_id": "1490509375",
+  "name": "hrms",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de hrms",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Organigrama",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Personal y permisos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Asistencia y vacaciones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Remuneraciones ficticias",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Flujos de aprobación",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Reportes",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Integración ERP",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con hrms: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

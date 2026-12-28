@@ -1,0 +1,75 @@
+{
+  "repository_id": "1512905646",
+  "name": "AI-Scientist-v2",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de AI-Scientist-v2",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Hipótesis",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Diseño experimental",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Búsqueda en árbol",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Métricas",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Ablaciones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Reproducibilidad",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Revisión crítica de resultados",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con AI-Scientist-v2: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

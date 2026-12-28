@@ -1,0 +1,75 @@
+{
+  "repository_id": "1511762470",
+  "name": "Symphonia",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de Symphonia",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Audio digital",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Contenedores y códecs",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Rust y crates",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Lectura y decodificación",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Metadatos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Buffers y rendimiento",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Integración con reproductor",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con Symphonia: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

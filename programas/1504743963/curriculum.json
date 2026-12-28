@@ -1,0 +1,85 @@
+{
+  "repository_id": "1504743963",
+  "name": "wazuh",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de wazuh",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "SIEM y agentes",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Arquitectura y fuentes de eventos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Reglas y decodificadores",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Integridad de archivos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Inventario y configuración",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Tableros y alertas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Gestión de vulnerabilidades",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Escalado y retención",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Integración SOAR",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C004",
+          "title": "Proyecto original aplicado con wazuh: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

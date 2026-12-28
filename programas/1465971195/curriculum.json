@@ -1,0 +1,95 @@
+{
+  "repository_id": "1465971195",
+  "name": "n8n",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de n8n",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Eventos y datos JSON",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Nodos y conexiones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Transformación y expresiones",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Webhooks y APIs",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C003",
+          "title": "Credenciales",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Control de flujo y errores",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Subflujos y reutilización",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C003",
+          "title": "Agentes y aprobaciones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Autohospedaje",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Observabilidad y escalabilidad",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Integración empresarial",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C004",
+          "title": "Proyecto original aplicado con n8n: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

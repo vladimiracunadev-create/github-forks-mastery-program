@@ -1,0 +1,70 @@
+{
+  "repository_id": "1416060276",
+  "name": "rea",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de rea",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Formatos y comportamiento",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "MCP",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Análisis de muestras propias",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Documentación de funciones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Validación independiente",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Ética y permisos",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con rea: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

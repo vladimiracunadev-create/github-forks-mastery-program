@@ -1,0 +1,75 @@
+{
+  "repository_id": "1448418869",
+  "name": "cline",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de cline",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Contexto del editor",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Modelos y permisos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Planificación de tareas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Pruebas y modificaciones",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "MCP e integraciones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Presupuestos",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Automatización supervisada",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con cline: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

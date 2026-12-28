@@ -1,0 +1,70 @@
+{
+  "repository_id": "1511740159",
+  "name": "t3code",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de t3code",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Sesiones y agentes",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Tareas y aprobación",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Gestión de proyectos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Contexto y continuidad",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Colaboración",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Evaluación y control de costos",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con t3code: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "repository_id": "1515358098",
+  "name": "dokploy",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de dokploy",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Contenedores y redes",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Arquitectura",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Proyectos y entornos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Docker Compose",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C003",
+          "title": "Variables y secretos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Dominios y TLS",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Despliegue de bases de datos",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C003",
+          "title": "Backups",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Observabilidad",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Recuperación",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "CI/CD y operación",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C004",
+          "title": "Proyecto original aplicado con dokploy: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

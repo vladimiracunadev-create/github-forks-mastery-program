@@ -1,0 +1,75 @@
+{
+  "repository_id": "1515354083",
+  "name": "mlkem-native",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de mlkem-native",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Criptografía clásica y postcuántica",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "KEM, claves y encapsulación",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "C y compilación",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "API y vectores de prueba",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Interoperabilidad",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Rendimiento y portabilidad",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Uso seguro sin criptografía casera",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con mlkem-native: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

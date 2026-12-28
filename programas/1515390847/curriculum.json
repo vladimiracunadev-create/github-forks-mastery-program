@@ -1,0 +1,75 @@
+{
+  "repository_id": "1515390847",
+  "name": "StatProofBook.github.io",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de StatProofBook.github.io",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Lógica y notación",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Probabilidad",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Distribuciones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Esperanza y varianza",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Estimación",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Inferencia",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Demostraciones y verificación",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con StatProofBook.github.io: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "repository_id": "1442449768",
+  "name": "Olmo-core",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de Olmo-core",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Tensores y PyTorch",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Transformers y tokenización",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Datos y lotes",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Configuración de modelos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Entrenamiento pequeño",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Checkpoints y métricas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Distribución y paralelismo",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Evaluación reproducible",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con Olmo-core: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "repository_id": "1439739404",
+  "name": "computer-science",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de computer-science",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Pensamiento computacional",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Programación",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Estructuras de datos",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Algoritmos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Sistemas operativos",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Redes",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Bases de datos",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Ingeniería de software",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto integrador",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C004",
+          "title": "Proyecto original aplicado con computer-science: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

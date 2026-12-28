@@ -1,0 +1,70 @@
+{
+  "repository_id": "1490501633",
+  "name": "Resume-Matcher",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de Resume-Matcher",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "CV estructurado",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Requisitos de cargo",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Normalización de habilidades",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Evaluación de coincidencia",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Sesgos y privacidad",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Mejoras verificables",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con Resume-Matcher: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

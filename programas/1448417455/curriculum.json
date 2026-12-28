@@ -1,0 +1,80 @@
+{
+  "repository_id": "1448417455",
+  "name": "OpenHands",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de OpenHands",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Agentes, tareas y espacios",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Entornos locales y remotos",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Integración ACP",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Automatizaciones y aprobaciones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Trazabilidad de tareas",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Aislamiento",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Comparación de proveedores",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Proyecto cooperativo",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con OpenHands: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

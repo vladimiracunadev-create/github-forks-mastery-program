@@ -1,0 +1,75 @@
+{
+  "repository_id": "1442448829",
+  "name": "marin",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de marin",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Datos de entrenamiento",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Tokenización",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Arquitectura",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Entrenamiento experimental",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Evaluación",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Reproducción de estudios",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Costos y gobernanza",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con marin: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

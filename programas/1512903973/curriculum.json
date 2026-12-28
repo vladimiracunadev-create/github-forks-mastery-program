@@ -1,0 +1,85 @@
+{
+  "repository_id": "1512903973",
+  "name": "axolotl",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de axolotl",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Datasets y tokenización",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Configuración",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "LoRA",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "QLoRA",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Entrenamiento y validación",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Checkpoints",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Evaluación de calidad",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Consumo de memoria",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Despliegue de adaptadores",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C004",
+          "title": "Proyecto original aplicado con axolotl: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

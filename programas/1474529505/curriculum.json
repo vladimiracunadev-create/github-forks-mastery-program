@@ -1,0 +1,75 @@
+{
+  "repository_id": "1474529505",
+  "name": "jmeter",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de jmeter",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Latencia y throughput",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Plan de pruebas",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Hilos y peticiones",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Datos y aserciones",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "Métricas y percentiles",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Ejecución no gráfica",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Reportes y capacidad",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con jmeter: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

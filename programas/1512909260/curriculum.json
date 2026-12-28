@@ -1,0 +1,80 @@
+{
+  "repository_id": "1512909260",
+  "name": "stride",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de stride",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "C# y escenas",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C003",
+          "title": "Game Studio",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Entidades y componentes",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Materiales y luces",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Física y animación",
+          "status": "planificado"
+        },
+        {
+          "id": "B03-C002",
+          "title": "UI y entrada",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Optimización",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Proyecto 3D original",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con stride: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}

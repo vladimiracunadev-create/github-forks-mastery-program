@@ -1,0 +1,70 @@
+{
+  "repository_id": "1448422605",
+  "name": "kander",
+  "blocks": [
+    {
+      "id": "B01",
+      "level": "Básico",
+      "classes": [
+        {
+          "id": "B01-C001",
+          "title": "Fundamentos, alcance y mapa de kander",
+          "status": "planificado"
+        },
+        {
+          "id": "B01-C002",
+          "title": "Reglas y tareas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "level": "Intermedio",
+      "classes": [
+        {
+          "id": "B02-C001",
+          "title": "Delegación",
+          "status": "planificado"
+        },
+        {
+          "id": "B02-C002",
+          "title": "Revisión independiente",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "level": "Avanzado",
+      "classes": [
+        {
+          "id": "B03-C001",
+          "title": "Gates y pruebas",
+          "status": "planificado"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "level": "Dominio e integración",
+      "classes": [
+        {
+          "id": "B04-C001",
+          "title": "Resolución de conflictos",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C002",
+          "title": "Métricas de entrega",
+          "status": "planificado"
+        },
+        {
+          "id": "B04-C003",
+          "title": "Proyecto original aplicado con kander: evidencia, pruebas y presentación",
+          "status": "planificado"
+        }
+      ]
+    }
+  ]
+}
